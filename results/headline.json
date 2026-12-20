@@ -1,0 +1,18 @@
+{
+  "first": 2000,
+  "last": 2024,
+  "countries": 160,
+  "narrowed": 122,
+  "africa_rural": 53,
+  "africa_urban": 87,
+  "africa_gap_before": 46.4,
+  "africa_gap": 33.6,
+  "africa_closed": 13,
+  "world_rural": 85,
+  "world_urban": 96,
+  "kenya_rural": 56,
+  "kenya_urban": 89,
+  "widest": "Burkina Faso",
+  "widest_before": 28,
+  "widest_gap": 47
+}

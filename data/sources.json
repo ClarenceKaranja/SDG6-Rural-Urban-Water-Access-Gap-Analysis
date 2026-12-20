@@ -1,0 +1,20 @@
+[
+  {
+    "code": "SH.H2O.BASW.RU.ZS",
+    "file": "data/raw/SH.H2O.BASW.RU.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SH.H2O.BASW.RU.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "82b50fd26c0f7e7c8c3884d196718a57372cf26d5c83e111bc6302b2d955c560",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SH.H2O.BASW.UR.ZS",
+    "file": "data/raw/SH.H2O.BASW.UR.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SH.H2O.BASW.UR.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "893f5a463747d44a9cd0c8f848da18674b0469ac622e30b610be25d1ab3c1b12",
+    "licence": "CC BY 4.0"
+  }
+]
